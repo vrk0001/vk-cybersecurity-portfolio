@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://vk-cybersecurity-portfolio.vinayakkalshetti2015.workers.dev/sitemap.xml
