@@ -1,0 +1,40 @@
+
+---
+import "../styles/global.css";
+
+const {
+  title = "Cybersecurity Portfolio | VK",
+  description = "Understanding systems. Engineering security. Investigating threats."
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#080d17" />
+
+    <!-- Open Graph: Social media sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="VK Cybersecurity Portfolio" />
+    <meta property="og:locale" content="en_GB" />
+
+    <!-- Twitter / X sharing -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <title>{title}</title>
+
+
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>
